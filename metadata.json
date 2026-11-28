@@ -1,0 +1,6 @@
+{
+  "name": "Runecrown: Shard Siege",
+  "description": "Tactical multiplayer puzzle-RPG featuring real-time co-op boss raids, competitive puzzle duels, and escalating combat levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
